@@ -1,16 +1,16 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { LangProvider } from "@/components/LangProvider";
 
 export const metadata: Metadata = {
-  title: "Imposter Game",
-  description: "Find the imposter who doesn't know the secret word. EN / AR.",
+  title: "Clinical Psychology Interview Trainer",
+  description:
+    "Adaptive flashcard trainer for a Clinical Psychology MS interview — spaced repetition, weak-spot targeting, and HR/technical/academic prep.",
 };
 
 export const viewport: Viewport = {
+  themeColor: "#0f1226",
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0f0f1a",
 };
 
 export default function RootLayout({
@@ -19,10 +19,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" dir="ltr" suppressHydrationWarning>
-      <body>
-        <LangProvider>{children}</LangProvider>
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }
